@@ -53,7 +53,7 @@ This is independent research based on public sources. The scouting client is ill
   author = {Khlif, Mohamed Mahmoud},
   title  = {Water for Food: Paying Gulf Farmers for the Groundwater They Save},
   year   = {2026},
-  url    = {https://github.com/Mahmoud-qf/gulf-agri-water-memo}
+  url    = {https://github.com/mahmoudkhlif/water-for-food}
 }
 ```
 
